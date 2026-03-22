@@ -1,0 +1,65 @@
+﻿[2m14:03:10[22m [34m[types][39m Generated [2m42ms[22m
+[2m14:03:10[22m [34m[build][39m output: [34m"static"[39m
+[2m14:03:10[22m [34m[build][39m mode: [34m"static"[39m
+[2m14:03:10[22m [34m[build][39m directory: [34mC:\feyzalsan.co\dist\[39m
+[2m14:03:10[22m [34m[build][39m Collecting build info...
+[2m14:03:10[22m [34m[build][39m [32mÔ£ô Completed in 59ms.[39m
+[2m14:03:10[22m [34m[build][39m Building static entrypoints...
+node.exe : [31m[1m14:
+03:11[22m [ERROR] [vit
+e][39m [31mÔ£ù[39m B
+uild failed in 522ms
+At line:1 char:1
++ & "C:\Program Files\n
+odejs/node.exe" "C:\Pro
+gram Files\nodejs/node_
+mo ...
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: ([31m[1m14:0   
+ 3:...failed in 522    
+ms:String) [], Rem    o
+teException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+[@tailwindcss/vite:gene
+rate:build] Cannot appl
+y unknown utility class
+ `bg-background-light`.
+ Are you using CSS modu
+les or similar and miss
+ing `@reference`? https
+://tailwindcss.com/docs
+/functions-and-directiv
+es#reference-directive
+file: C:/feyzalsan.co/s
+rc/styles/global.css
+  [1mStack trace:[22m
+[2m    at onInvalidCan
+didate (file:///C:/feyz
+alsan.co/node_modules/t
+ailwindcss/dist/chunk-F
+4544Y4M.mjs:21:1314)
+    at file:///C:/feyza
+lsan.co/node_modules/ta
+ilwindcss/dist/chunk-F4
+544Y4M.mjs:21:355
+    at _ (file:///C:/fe
+yzalsan.co/node_modules
+/tailwindcss/dist/chunk
+-F4544Y4M.mjs:3:1377)
+    at Zi (file:///C:/f
+eyzalsan.co/node_module
+s/tailwindcss/dist/chun
+k-F4544Y4M.mjs:38:294)
+    at async yf (file:/
+//C:/feyzalsan.co/node_
+modules/tailwindcss/dis
+t/chunk-F4544Y4M.mjs:38
+:1406)[22m

@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+  --color-accent-blue: #007AFF;
+  --color-accent-red: #E31837;
+  --color-background-dark: #121212;
+  --color-background-light: #FFFFFF;
+  --font-sans: "Inter", "system-ui", "sans-serif";
+}
+
+@layer base {
+  body {
+    background-color: var(--color-background-light);
+    color: #000000;
+    transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 300ms;
+  }
+  .dark body {
+    background-color: var(--color-background-dark);
+    color: #FFFFFF;
+  }
+}
